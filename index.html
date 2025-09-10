@@ -1,0 +1,230 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arpit's Portfolio - C++ Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Reset and fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(120deg, #1e293b, #334155 100%);
+      font-family: 'Montserrat', sans-serif;
+      color: #e2e8f0;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: rgba(30,41,59,0.93);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      margin-bottom: 1.3rem;
+      box-shadow: 0 4px 30px #38bdf824;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 0.7rem;
+      color: #bae6fd;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #38bdf8;
+      margin-bottom: 0.4rem;
+    }
+    main {
+      max-width: 650px;
+      margin: 2rem auto;
+      background: rgba(51,65,85,0.9);
+      border-radius: 1rem;
+      box-shadow: 0 4px 24px #0003;
+      padding: 2rem;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: #38bdf8;
+      letter-spacing: 0.02em;
+      font-weight: 600;
+      border-left: 4px solid #38bdf8;
+      padding-left: 0.6em;
+    }
+    ul.skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 0.9rem;
+      list-style: none;
+      padding: 0;
+    }
+    ul.skills-list li {
+      background: #1e293bcc;
+      padding: 0.8em 0.7em;
+      border-radius: 0.7em;
+      font-size: 1rem;
+      font-weight: 500;
+      box-shadow: 0 2px 10px #0e203088;
+      transition: background 0.2s;
+    }
+    ul.skills-list li:hover {
+      background: #38bdf828;
+      color: #38bdf8;
+    }
+    .exp-timeline {
+      border-left: 2.5px solid #38bdf8;
+      padding-left: 1em;
+      margin-top: 1em;
+    }
+    .exp-entry {
+      margin-bottom: 1.2em;
+      position: relative;
+    }
+    .exp-entry::before {
+      content: '';
+      position: absolute;
+      left: -1.18em;
+      top: 0.22em;
+      width: 12px;
+      height: 12px;
+      background: #38bdf8;
+      border-radius: 50%;
+      border: 2.5px solid #334155;
+    }
+    .exp-title {
+      font-weight: 600;
+      color: #bae6fd;
+      font-size: 1.07rem;
+    }
+    .exp-years {
+      font-size: 0.93rem;
+      color: #38bdf8;
+      margin-bottom: .35em;
+      font-weight: 400;
+    }
+    .exp-desc {
+      font-size: 0.98rem;
+      color: #e0eafd;
+    }
+    .contact-btn {
+      display: inline-block;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-top: 1em;
+      padding: 0.8em 2em;
+      border-radius: 2em;
+      background: linear-gradient(90deg,#38bdf8,#0ea5e9);
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      letter-spacing: 0.03em;
+      box-shadow: 0 2px 12px #38bdf84c;
+      transition: transform 0.14s;
+      text-decoration: none;
+    }
+    .contact-btn:hover {
+      transform: scale(1.06);
+      background: linear-gradient(90deg,#0ea5e9,#38bdf8);
+    }
+    footer {
+      text-align: center;
+      color: #94a3b8;
+      padding: 2rem 0 1rem;
+      font-size: 1rem;
+      background: transparent;
+      font-weight: 400;
+    }
+    @media (max-width: 650px) {
+      main {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://api.dicebear.com/8.x/thumbs/svg?seed=Arpit" alt="Arpit Avatar" class="avatar" />
+    <h1>Arpit</h1>
+    <h2>C++ Developer &amp; Software Engineer</h2>
+    <p style="color:#cbd5e1;font-size:1.03rem;max-width:460px;margin:0 auto">Building high-performance applications with modern C++.<br>
+      9+ years of hands-on development experience.</p>
+  </header>
+  <main>
+    <section>
+      <div class="section-title">Skills</div>
+      <ul class="skills-list">
+        <li>C++ (11/14/17/20)</li>
+        <li>STL &amp; Boost</li>
+        <li>Multithreading</li>
+        <li>OOP &amp; Design Patterns</li>
+        <li>Software Architecture</li>
+        <li>Linux &amp; Shell Scripting</li>
+        <li>Data Structures &amp; Algorithms</li>
+        <li>Embedded Systems</li>
+        <li>Performance Optimization</li>
+        <li>Unit Testing (Google Test)</li>
+        <li>CI/CD (Jenkins, Gitlab)</li>
+        <li>Version Control (Git)</li>
+        <li>Python (scripting &amp; automation)</li>
+        <li>Code Reviews &amp; Mentoring</li>
+        <li>Agile/Scrum</li>
+      </ul>
+    </section>
+    <section>
+      <div class="section-title">Experience</div>
+      <div class="exp-timeline">
+        <div class="exp-entry">
+          <div class="exp-title">Senior C++ Developer</div>
+          <div class="exp-years">2018 – Present</div>
+          <div class="exp-desc">
+            Leading architecture and development of scalable, cross-platform software.<br>
+            Mentoring junior developers, code reviewing, and optimizing code for enterprise clients.
+          </div>
+        </div>
+        <div class="exp-entry">
+          <div class="exp-title">C++ Engineer</div>
+          <div class="exp-years">2015 – 2018</div>
+          <div class="exp-desc">
+            Developed and maintained large-scale C++ systems, implemented modern C++ features for reliability and performance.
+          </div>
+        </div>
+        <div class="exp-entry">
+          <div class="exp-title">Software Developer</div>
+          <div class="exp-years">2012 – 2015</div>
+          <div class="exp-desc">
+            Started career focusing on C++ core development and system programming, collaborating in cross-functional teams.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="section-title">Contact</div>
+      <a href="mailto:arpit.cpp@gmail.com" class="contact-btn">Email Me</a>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Arpit &mdash; C++ Developer Portfolio
+  </footer>
+  <script>
+    // Optional: Add a little interaction!
+    document.querySelector('.contact-btn').addEventListener('click', function(){
+      setTimeout(() => {
+        alert("Thank you for reaching out! I'll get back to you soon.");
+      }, 800);
+    });
+  </script>
+</body>
+</html>
+```
